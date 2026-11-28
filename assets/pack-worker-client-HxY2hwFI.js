@@ -1,0 +1,1 @@
+function e(e){return new Worker(`/icones/assets/index-MXeTSaY_.js`,{type:`module`,name:e?.name})}var t=new e({name:`IconesPackWorker`});export{t as packerWorker};
